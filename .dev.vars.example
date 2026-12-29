@@ -1,0 +1,4 @@
+# Your Iris password: locks every route except / , /setup and GET /health. Choose a strong one, or run
+# `openssl rand -base64 32`. You'll type it once more on your Worker's /setup page.
+# Stored secrets are encrypted with a key derived from it, so changing it makes them unreadable.
+IRIS_API_TOKEN=
